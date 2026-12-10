@@ -1935,7 +1935,7 @@ impl Tia {
 /// `0x80` released. Latched (`enabled == true`): a press pulls the value low
 /// and it holds there even after release; releasing the pin keeps the previous
 /// value. The latch re-opens (and so starts following the pin again) when
-/// VBLANK bit 6 is cleared. Per `reference/by-topic/tia/tia-reference.md` § Input.
+/// VBLANK bit 6 is cleared. Per the Stella Programmer's Guide (Steve Wright, Atari, 1979), section 12.2, "Latched input ports".
 #[must_use]
 fn latched_inpt(enabled: bool, pressed: bool, prev: u8) -> u8 {
     if pressed {
