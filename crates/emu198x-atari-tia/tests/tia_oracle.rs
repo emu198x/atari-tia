@@ -73,7 +73,7 @@ fn scenario_player(tia: &mut Tia) {
 
 /// Same player, but HMOVE is strobed (zero motion) every line so the HMOVE
 /// comb — the 8 blanked pixels at the left — appears on each visible line.
-/// This is the scenario the HMOVE rewrite will move; re-bless against Stella.
+/// A change to the HMOVE model moves this scenario's golden; re-bless against Stella.
 fn scenario_hmove_comb(tia: &mut Tia) {
     tia.write(0x01, 0x00);
     tia.write(0x09, 0x88); // COLUBK — coloured so the (black) comb is visible
